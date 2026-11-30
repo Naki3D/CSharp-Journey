@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PorteeVariables")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a8cb58e942fd4ed334bf9164072b1d5e7f56ebbb")]
 [assembly: System.Reflection.AssemblyProductAttribute("PorteeVariables")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PorteeVariables")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
