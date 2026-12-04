@@ -12,22 +12,20 @@ void PlayGame()
 
     while (play) 
     {
-        var target;
-        var roll;
-
+        var target= SetTarget();
         Console.WriteLine($"Roll a number greater than {target} to win!");
-        Console.WriteLine($"You rolled a {roll}");
-        Console.WriteLine(WinOrLose());
-        Console.WriteLine("\nPlay again? (Y/N)");
 
+        var roll = GetRollValue();
+        Console.WriteLine($"You rolled a {roll}");
+
+        Console.WriteLine(WinOrLose(target,roll));
+        Console.WriteLine("\nPlay again? (Y/N)");
         play = ShouldPlay();
     }
 }
 
 bool ShouldPlay()
-{
-    Console.WriteLine("Would you like to play again (Y/N)?");
-    
+{    
     if (Console.ReadLine() != "Y")
     {
         return false;
@@ -35,8 +33,21 @@ bool ShouldPlay()
     return true;
 }
 
-int setTarget()
+int SetTarget()
 {
-    var  rand = new Random();
-    rand.Next(5);
+    var rand = new Random();
+    return rand.Next(1,5);
+}
+
+int GetRollValue()
+{
+    var rand = new Random();
+    return rand.Next(1,6);
+}
+
+string WinOrLose(int target, int roll)
+{
+    string result = "You lose!";
+    result = target < roll ? "You Win!": result ;
+    return result;
 }

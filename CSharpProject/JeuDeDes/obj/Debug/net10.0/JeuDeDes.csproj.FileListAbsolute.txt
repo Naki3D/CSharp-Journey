@@ -1,0 +1,15 @@
+C:\Users\tpre\Documents\PROGRAMMATION\dotnet\CSharp-Journey\CSharpProject\JeuDeDes\bin\Debug\net10.0\JeuDeDes.exe
+C:\Users\tpre\Documents\PROGRAMMATION\dotnet\CSharp-Journey\CSharpProject\JeuDeDes\bin\Debug\net10.0\JeuDeDes.deps.json
+C:\Users\tpre\Documents\PROGRAMMATION\dotnet\CSharp-Journey\CSharpProject\JeuDeDes\bin\Debug\net10.0\JeuDeDes.runtimeconfig.json
+C:\Users\tpre\Documents\PROGRAMMATION\dotnet\CSharp-Journey\CSharpProject\JeuDeDes\bin\Debug\net10.0\JeuDeDes.dll
+C:\Users\tpre\Documents\PROGRAMMATION\dotnet\CSharp-Journey\CSharpProject\JeuDeDes\bin\Debug\net10.0\JeuDeDes.pdb
+C:\Users\tpre\Documents\PROGRAMMATION\dotnet\CSharp-Journey\CSharpProject\JeuDeDes\obj\Debug\net10.0\JeuDeDes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tpre\Documents\PROGRAMMATION\dotnet\CSharp-Journey\CSharpProject\JeuDeDes\obj\Debug\net10.0\JeuDeDes.AssemblyInfoInputs.cache
+C:\Users\tpre\Documents\PROGRAMMATION\dotnet\CSharp-Journey\CSharpProject\JeuDeDes\obj\Debug\net10.0\JeuDeDes.AssemblyInfo.cs
+C:\Users\tpre\Documents\PROGRAMMATION\dotnet\CSharp-Journey\CSharpProject\JeuDeDes\obj\Debug\net10.0\JeuDeDes.csproj.CoreCompileInputs.cache
+C:\Users\tpre\Documents\PROGRAMMATION\dotnet\CSharp-Journey\CSharpProject\JeuDeDes\obj\Debug\net10.0\JeuDeDes.sourcelink.json
+C:\Users\tpre\Documents\PROGRAMMATION\dotnet\CSharp-Journey\CSharpProject\JeuDeDes\obj\Debug\net10.0\JeuDeDes.dll
+C:\Users\tpre\Documents\PROGRAMMATION\dotnet\CSharp-Journey\CSharpProject\JeuDeDes\obj\Debug\net10.0\refint\JeuDeDes.dll
+C:\Users\tpre\Documents\PROGRAMMATION\dotnet\CSharp-Journey\CSharpProject\JeuDeDes\obj\Debug\net10.0\JeuDeDes.pdb
+C:\Users\tpre\Documents\PROGRAMMATION\dotnet\CSharp-Journey\CSharpProject\JeuDeDes\obj\Debug\net10.0\JeuDeDes.genruntimeconfig.cache
+C:\Users\tpre\Documents\PROGRAMMATION\dotnet\CSharp-Journey\CSharpProject\JeuDeDes\obj\Debug\net10.0\ref\JeuDeDes.dll

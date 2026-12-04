@@ -8,23 +8,23 @@
     "net10.0": []
   },
   "packageFolders": {
-    "C:\\Users\\tprev\\.nuget\\packages\\": {},
+    "C:\\Users\\tpre\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\TPRE\\Documents\\PROGRAMMATION\\DOTNET\\CSharp-Journey\\CSharpProject\\JeuDeDes\\JeuDeDes.csproj",
+      "projectUniqueName": "C:\\Users\\tpre\\Documents\\PROGRAMMATION\\dotnet\\CSharp-Journey\\CSharpProject\\JeuDeDes\\JeuDeDes.csproj",
       "projectName": "JeuDeDes",
-      "projectPath": "D:\\TPRE\\Documents\\PROGRAMMATION\\DOTNET\\CSharp-Journey\\CSharpProject\\JeuDeDes\\JeuDeDes.csproj",
-      "packagesPath": "C:\\Users\\tprev\\.nuget\\packages\\",
-      "outputPath": "D:\\TPRE\\Documents\\PROGRAMMATION\\DOTNET\\CSharp-Journey\\CSharpProject\\JeuDeDes\\obj\\",
+      "projectPath": "C:\\Users\\tpre\\Documents\\PROGRAMMATION\\dotnet\\CSharp-Journey\\CSharpProject\\JeuDeDes\\JeuDeDes.csproj",
+      "packagesPath": "C:\\Users\\tpre\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\tpre\\Documents\\PROGRAMMATION\\dotnet\\CSharp-Journey\\CSharpProject\\JeuDeDes\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\tprev\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\tpre\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
