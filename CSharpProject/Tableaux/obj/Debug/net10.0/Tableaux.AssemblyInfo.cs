@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Tableaux")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+56b11a3b0a363f76e02537a53fa89270a0bdbdbb")]
 [assembly: System.Reflection.AssemblyProductAttribute("Tableaux")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Tableaux")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
