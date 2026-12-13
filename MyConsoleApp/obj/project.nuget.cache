@@ -1,18 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "5wSp5ZvmB8M=",
+  "dgSpecHash": "Gk4YbKVo/YI=",
   "success": true,
-  "projectFilePath": "C:\\Users\\tpre\\Documents\\PROGRAMMATION\\dotnet\\CSharp-Journey\\MyConsoleApp\\MyConsoleApp.csproj",
+  "projectFilePath": "D:\\TPRE\\Documents\\PROGRAMMATION\\DOTNET\\CSharp-Journey\\MyConsoleApp\\MyConsoleApp.csproj",
   "expectedPackageFiles": [],
-  "logs": [
-    {
-      "code": "Undefined",
-      "level": "Warning",
-      "message": "Problem reading the cache file C:\\Users\\tpre\\Documents\\PROGRAMMATION\\dotnet\\CSharp-Journey\\MyConsoleApp\\obj\\project.nuget.cache : '<' is an invalid start of a property name. Expected a '\"'. Path: $ | LineNumber: 2 | BytePositionInLine: 0.",
-      "projectPath": "C:\\Users\\tpre\\Documents\\PROGRAMMATION\\dotnet\\CSharp-Journey\\MyConsoleApp\\MyConsoleApp.csproj",
-      "warningLevel": 1,
-      "filePath": "C:\\Users\\tpre\\Documents\\PROGRAMMATION\\dotnet\\CSharp-Journey\\MyConsoleApp\\MyConsoleApp.csproj",
-      "targetGraphs": []
-    }
-  ]
+  "logs": []
 }
