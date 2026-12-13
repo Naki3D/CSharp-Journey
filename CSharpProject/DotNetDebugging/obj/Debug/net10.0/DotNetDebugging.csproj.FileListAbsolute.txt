@@ -1,0 +1,15 @@
+D:\TPRE\Documents\PROGRAMMATION\DOTNET\CSharp-Journey\CSharpProject\DotNetDebugging\bin\Debug\net10.0\DotNetDebugging.exe
+D:\TPRE\Documents\PROGRAMMATION\DOTNET\CSharp-Journey\CSharpProject\DotNetDebugging\bin\Debug\net10.0\DotNetDebugging.deps.json
+D:\TPRE\Documents\PROGRAMMATION\DOTNET\CSharp-Journey\CSharpProject\DotNetDebugging\bin\Debug\net10.0\DotNetDebugging.runtimeconfig.json
+D:\TPRE\Documents\PROGRAMMATION\DOTNET\CSharp-Journey\CSharpProject\DotNetDebugging\bin\Debug\net10.0\DotNetDebugging.dll
+D:\TPRE\Documents\PROGRAMMATION\DOTNET\CSharp-Journey\CSharpProject\DotNetDebugging\bin\Debug\net10.0\DotNetDebugging.pdb
+D:\TPRE\Documents\PROGRAMMATION\DOTNET\CSharp-Journey\CSharpProject\DotNetDebugging\obj\Debug\net10.0\DotNetDebugging.GeneratedMSBuildEditorConfig.editorconfig
+D:\TPRE\Documents\PROGRAMMATION\DOTNET\CSharp-Journey\CSharpProject\DotNetDebugging\obj\Debug\net10.0\DotNetDebugging.AssemblyInfoInputs.cache
+D:\TPRE\Documents\PROGRAMMATION\DOTNET\CSharp-Journey\CSharpProject\DotNetDebugging\obj\Debug\net10.0\DotNetDebugging.AssemblyInfo.cs
+D:\TPRE\Documents\PROGRAMMATION\DOTNET\CSharp-Journey\CSharpProject\DotNetDebugging\obj\Debug\net10.0\DotNetDebugging.csproj.CoreCompileInputs.cache
+D:\TPRE\Documents\PROGRAMMATION\DOTNET\CSharp-Journey\CSharpProject\DotNetDebugging\obj\Debug\net10.0\DotNetDebugging.sourcelink.json
+D:\TPRE\Documents\PROGRAMMATION\DOTNET\CSharp-Journey\CSharpProject\DotNetDebugging\obj\Debug\net10.0\DotNetDebugging.dll
+D:\TPRE\Documents\PROGRAMMATION\DOTNET\CSharp-Journey\CSharpProject\DotNetDebugging\obj\Debug\net10.0\refint\DotNetDebugging.dll
+D:\TPRE\Documents\PROGRAMMATION\DOTNET\CSharp-Journey\CSharpProject\DotNetDebugging\obj\Debug\net10.0\DotNetDebugging.pdb
+D:\TPRE\Documents\PROGRAMMATION\DOTNET\CSharp-Journey\CSharpProject\DotNetDebugging\obj\Debug\net10.0\DotNetDebugging.genruntimeconfig.cache
+D:\TPRE\Documents\PROGRAMMATION\DOTNET\CSharp-Journey\CSharpProject\DotNetDebugging\obj\Debug\net10.0\ref\DotNetDebugging.dll
