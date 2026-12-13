@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("JeuDeDes")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+49af6a7af9c7d9ba4e31bdafaa4ee3e19451a007")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4c28ecfe1fcb24cbda92029f8669189f503e2d25")]
 [assembly: System.Reflection.AssemblyProductAttribute("JeuDeDes")]
 [assembly: System.Reflection.AssemblyTitleAttribute("JeuDeDes")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
