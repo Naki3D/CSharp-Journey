@@ -447,23 +447,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\tpre\\.nuget\\packages\\": {},
+    "C:\\Users\\tprev\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\tpre\\Documents\\PROGRAMMATION\\dotnet\\CSharp-Journey\\CSharpProject\\ContosoPizza\\ContosoPizza.csproj",
+      "projectUniqueName": "d:\\TPRE\\Documents\\PROGRAMMATION\\DOTNET\\CSharp-Journey\\CSharpProject\\ContosoPizza\\ContosoPizza.csproj",
       "projectName": "ContosoPizza",
-      "projectPath": "C:\\Users\\tpre\\Documents\\PROGRAMMATION\\dotnet\\CSharp-Journey\\CSharpProject\\ContosoPizza\\ContosoPizza.csproj",
-      "packagesPath": "C:\\Users\\tpre\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\tpre\\Documents\\PROGRAMMATION\\dotnet\\CSharp-Journey\\CSharpProject\\ContosoPizza\\obj\\",
+      "projectPath": "d:\\TPRE\\Documents\\PROGRAMMATION\\DOTNET\\CSharp-Journey\\CSharpProject\\ContosoPizza\\ContosoPizza.csproj",
+      "packagesPath": "C:\\Users\\tprev\\.nuget\\packages\\",
+      "outputPath": "d:\\TPRE\\Documents\\PROGRAMMATION\\DOTNET\\CSharp-Journey\\CSharpProject\\ContosoPizza\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\tpre\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\tprev\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -514,24 +514,6 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
-        "downloadDependencies": [
-          {
-            "name": "Microsoft.AspNetCore.App.Ref",
-            "version": "[8.0.34, 8.0.34]"
-          },
-          {
-            "name": "Microsoft.NETCore.App.Host.win-x64",
-            "version": "[8.0.34, 8.0.34]"
-          },
-          {
-            "name": "Microsoft.NETCore.App.Ref",
-            "version": "[8.0.34, 8.0.34]"
-          },
-          {
-            "name": "Microsoft.WindowsDesktop.App.Ref",
-            "version": "[8.0.34, 8.0.34]"
-          }
-        ],
         "frameworkReferences": {
           "Microsoft.AspNetCore.App": {
             "privateAssets": "none"
